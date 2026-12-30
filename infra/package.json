@@ -9,12 +9,12 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.273.0",
+    "aws-cdk-lib": "^2.280.1",
     "constructs": "^10.4.0"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
-    "aws-cdk": "^2.1147.0",
+    "aws-cdk": "^2.1153.0",
     "esbuild": "^0.28.2",
     "graphql": "^16.14.2",
     "tsx": "^4.19.0",
